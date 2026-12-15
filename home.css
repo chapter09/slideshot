@@ -31,6 +31,9 @@ header h1 { margin:8px 0 0; font-size:clamp(28px, 7vw, 40px); line-height:1.15; 
          box-shadow:0 6px 18px rgba(10,14,50,.3); }
 .store:hover, .store:focus-visible { background:#EEF0FF; }
 .note { margin:10px 0 0; font-size:13px; color:rgba(255,255,255,.7); }
+.price { max-width:32em; margin:16px auto 0; font-size:15px; line-height:1.5;
+         color:rgba(255,255,255,.85); text-wrap:balance; }
+.price strong { color:#fff; }
 
 /* Language menu at the top of the header. */
 .langs { display:flex; flex-wrap:wrap; justify-content:center; gap:2px 16px;
